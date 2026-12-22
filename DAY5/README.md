@@ -79,7 +79,7 @@ The DC plot illustrates the changes in the inverter voltage transfer characteris
 
 The following notes contain the circuit diagrams, power supply scaling concepts, voltage transfer characteristics and energy-related observations.
 
-![<img width="1600" height="1192" alt="page1" src="https://github.com/user-attachments/assets/78f06f0b-dbab-4b54-90ed-3b9bef09aed2" />
+<img width="1600" height="1192" alt="page1" src="https://github.com/user-attachments/assets/78f06f0b-dbab-4b54-90ed-3b9bef09aed2" />
 
 
 ---
